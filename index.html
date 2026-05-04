@@ -13,8 +13,8 @@
       --border: #2a2a35;
       --text: #e4e4e8;
       --muted: #8888a0;
-      --accent: #e74c3c;
-      --accent-light: #ff6b6b;
+      --accent: #6c5ce7;
+      --accent-light: #a29bfe;
       --radius: 6px;
     }
 
@@ -444,7 +444,7 @@
 
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(255,107,107,0.35)';
+      ctx.fillStyle = 'rgba(162,155,254,0.35)';
       ctx.fill();
 
       for (let j = i + 1; j < particles.length; j++) {
@@ -456,7 +456,7 @@
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(231,76,60,${0.15 * (1 - dist / MAX_DIST)})`;
+          ctx.strokeStyle = `rgba(108,92,231,${0.15 * (1 - dist / MAX_DIST)})`;
           ctx.stroke();
         }
       }
